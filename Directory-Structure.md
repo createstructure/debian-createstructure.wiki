@@ -5,7 +5,6 @@
 ├── Makefile
 ├── bin # source code
 │   ├── createstructure.cpp
-│   ├── createstructure.setting
 │   ├── global-libraries
 │   │   ├── bin # source code
 │   │   │   ├── cryptation.hpp
@@ -47,5 +46,5 @@
     ├── LICENSE
     └── README.md
 
-9 directories, 35 files
+9 directories, 34 files
 ```
