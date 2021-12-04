@@ -14,14 +14,10 @@
 │   │   │   ├── positive.hpp
 │   │   │   ├── rest.hpp
 │   │   │   └── sleep.hpp
-│   │   ├── docs # documentation
-│   │   │   ├── CHANGELOG.md
-│   │   │   ├── LICENSE
-│   │   │   ├── README.md
-│   │   │   └── dependeces.svg
-│   │   └── workflows
-│   │       ├── push.yml
-│   │       └── release.yml
+│   │   └── docs # documentation
+│   │       ├── CHANGELOG.md
+│   │       ├── LICENSE
+│   │       └── README.md
 │   └── local-libraries
 │       ├── create.hpp
 │       ├── help.hpp
@@ -29,6 +25,7 @@
 │       ├── settings.hpp
 │       └── version.hpp
 ├── createstructure.1
+├── createstructure.2
 ├── createstructure.in
 ├── debian # debian control code
 │   ├── changelog
@@ -46,5 +43,5 @@
     ├── LICENSE
     └── README.md
 
-9 directories, 34 files
+8 directories, 32 files
 ```
