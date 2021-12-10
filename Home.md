@@ -1,3 +1,3 @@
 ## :octocat: Description :octocat:
 Debian client app
-![createstructure/debian-createstructure](https://opengraph.githubassets.com/ffec71b52f5a8aad89c032753b480a607568cc335e0d8769b84c26c05163c2ad/createstructure/debian-createstructure)
+![createstructure/debian-createstructure](https://opengraph.githubassets.com/e70599f5ca5c492db73812476122bff220d3b265cd302b67812cd27380cf16a9/createstructure/debian-createstructure)
