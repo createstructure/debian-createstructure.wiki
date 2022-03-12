@@ -17,7 +17,9 @@
 │   │   └── docs # documentation
 │   │       ├── CHANGELOG.md
 │   │       ├── LICENSE
-│   │       └── README.md
+│   │       ├── README.md
+│   │       ├── libraries-createstructure-Class-UML.svg
+│   │       └── libraries-createstructure.drawio
 │   └── local-libraries
 │       ├── create.hpp
 │       ├── help.hpp
@@ -45,5 +47,5 @@
     ├── debian # debian control code-createstructure-Class-UML.svg
     └── debian-createstructure.drawio
 
-8 directories, 34 files
+8 directories, 36 files
 ```
